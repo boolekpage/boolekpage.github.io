@@ -1188,6 +1188,7 @@ const texts = {
         smartverVideo: 'https://www.youtube.com/embed/DHddTVPYIwE?si=BLmTXA8IZPTYTjQv',
         boolcraftDesc: "EN: BOOLCRAFT is a voxel-based video game for simulating digital circuits; it is highly engaging for learning purposes, as well as for designing systems that require digital logic.",
         boolcraftCta: 'View Products',
+        boolcraftVideo: 'https://www.youtube.com/embed/BQM28mwQl2Q?si=kWCv1bS6U9e4ApI_',
         dubVideo: 'https://www.youtube.com/embed/QdkTdNoiays?si=SEJZeCkrsQIjMjH1',
         dubDesc: 'DUBYET is a professional AI-powered audio translation and dubbing software that converts audio and video into other languages while preserving original timing and structure. MIXBEEN complements this with precise, fully local audio-video mixing and synchronization.',
         dubCta: 'View Products',
@@ -1211,6 +1212,7 @@ const texts = {
         smartverVideo: 'https://www.youtube.com/embed/X3OL3amswKc?si=BxN7pa74gZ4Z5cu6',
         boolcraftDesc: "BOOLCRAFT es un videojuego de tipo voxel para simulación de circuitos digitales, muy entretenido para aprendizaje, además para diseño de sistemas que requieran lógica digital.",
         boolcraftCta: 'Ver Productos',
+        boolcraftVideo: 'https://www.youtube.com/embed/BQM28mwQl2Q?si=kWCv1bS6U9e4ApI_',
         dubVideo: 'https://www.youtube.com/embed/kBcBFyA13bU?si=MqnkPiDaLorZg25Q',
         dubDesc: 'DUBYET es un software de traducción y doblaje de audio con IA que permite transcribir, traducir y generar voces dobladas automáticamente, respetando los tiempos del audio original. MIXBEEN complementa esto permitiendo mezclar y sincronizar audio y video de forma precisa y local.',
         dubCta: 'Ver Productos',
@@ -1237,10 +1239,11 @@ function applyLang(lang) {
     document.getElementById('stat2').textContent = t.stat2;
     document.getElementById('stat3').textContent = t.stat3;
     document.getElementById('stat4').textContent = t.stat4;
-    document.getElementById('smartver-desc').textContent = t.smartverDesc;
-    document.getElementById('smartver-cta').textContent = t.smartverCta;
     document.getElementById('boolcraft-desc').textContent = t.boolcraftDesc;    
     document.getElementById('boolcraft-cta').textContent = t.boolcraftCta;    
+    document.getElementById('boolcraft-video').src = t.boolcraftVideo;
+    document.getElementById('smartver-desc').textContent = t.smartverDesc;
+    document.getElementById('smartver-cta').textContent = t.smartverCta;
     document.getElementById('smartver-video').src = t.smartverVideo;
     document.getElementById('dubyet-video').src = t.dubVideo;
     document.getElementById('dubyet-desc').textContent = t.dubDesc;
